@@ -25,7 +25,7 @@
 &nbsp;
 
 <div align="center">
-<img src="D:/UoYork/Project/Website/mywebsitepage/bmhctalk.jpg"  width="60%" height="60%"> </div>
+<img src="D:/UoYork/Project/Website/mywebsitepage/bmhctalk.jpg"  width="40%" height="40%"> </div>
 &nbsp;
 
 <div align="justify">
@@ -38,7 +38,7 @@
 **January 2026**: We presented two talks and held discussions for the women's and men's groups in the Pakistani Community Centre, Derby. Our discussions sparked genuine interest in the importance of research on multilingual heritage-language communities in the UK, and generally - on the value of studying language control in older adults. </div>
 
 <div align="center">
-<img src="D:/UoYork/Project/Website/mywebsitepage/derbytalk.jpg"  width="60%" height="60%"> </div>
+<img src="D:/UoYork/Project/Website/mywebsitepage/derbytalk.jpg"  width="55%" height="55%"> </div>
 &nbsp;
 
 <div align="justify">
@@ -46,17 +46,15 @@
 &nbsp;
 
 **November 2025**: We were invited to Small Heath's Neighbourhood Planning event, Birmingham. We spoke about the importance of multilingualism in our community and neighbourhood, and how multilingual people's cognitive and language abilities may change with age. We specifically addressed the importance of including multilinguals' voices in the better scientific understanding of ageing and dementia. </div>
-&nbsp;
 
 <div align="center">
 <img src="D:/UoYork/Project/Website/mywebsitepage/smallheath.jpg"  width="60%" height="60%"> </div>
 &nbsp;
 
 <div align="justify">
-**November 2025**: We gave a talk at Hamara Centre's men's group, Leeds. We discussed the meaning of multilingualism, the status of South Asian languages in the UK, and how our brain changes - including its language abilities - when we age. </div>
+**November 2025**: We gave a talk at Hamara Centre's men's group, Leeds. We discussed the meaning of multilingualism, the status of South Asian languages in the UK, and how our brain changes - including its language abilities - when we age.
 &nbsp;
 
-<div align="justify">
 **October 2025**: We gave a talk at Hamara Centre's women’s group, Leeds. Here we discussed the nature of multilingualism in the context of South Asian languages, how languages change across generations, as well as language and ageing more broadly. </div>
 
 <div align="center">
@@ -81,15 +79,57 @@
 
 ## Media
 <div align="justify">
-**September 2025**: Dr Farah Nazir and Dr Angela de Bruin were invited as guests at Fever FM Radio to discuss the way language changes with ageing and why there is little research on how this affects bilingual speakers, especially of minority languages like Pahari-Pothwari/Mirpuri and/or Panjabi. They also discussed topics such as which language we think and feel in and how that changes from a generation to another within a diaspora. Listen back here from 1:10:50 onwards using <a href="https://player.autopod.xyz/1023047" target="_blank">this direct link to the recording</a>. </div>
+**September 2025**: Dr Farah Nazir and Dr Angela de Bruin were invited as guests at Fever FM Radio to discuss the way language changes with ageing and why there is little research on how this affects bilingual speakers, especially of minority languages like Pahari-Pothwari/Mirpuri and/or Panjabi. They also discussed topics such as which language we think and feel in and how that changes from a generation to another within a diaspora. Listen back here from 1:10:50 onwards using <a href="https://player.autopod.xyz/1023047" target="_blank">this direct link to the recording</a>.</div>
 
 <div align="center">
-<img src="D:/UoYork/Project/Website/mywebsitepage/feverfm.jpeg"  width="40%" height="40%"> </div>
+<img src="D:/UoYork/Project/Website/mywebsitepage/feverfm.jpeg"  width="40%" height="40%"></div>
 &nbsp;
 
 &nbsp;
 
 ## Conference presentations and posters
+<div align="justify">
+**June 2026**: Zlati presented a poster at the 6th International Symposium on Bilingual and L2 Processing in Adults and Children (ISBPAC), held at the University of Reading. She presented some preliminary data on language control in the context of connected speech and ageing. </div>
+
+<div align="center">
+<img src="D:/UoYork/Project/Website/mywebsitepage/ISBPAC_Zlati.jpg"  width="40%" height="40%"> </div>
+&nbsp;
+
+<div style="text-indent: -40px; padding-left: 40px;">
+Ilchovska, Z. G., Nazir, F., Arif, I., & de Bruin, A. (2026, June). *The effects of ageing and interactional context on language control in connected speech.* 6th International Symposium on Bilingual and L2 Processing in Adults and Children, Reading, UK.</div>
+&nbsp;
+
+<div align="justify">
+**June 2026**: Angela gave a talk, while Zlati presented a poster at the Conference on Multilingualsm, held at Université Toulouse – Jean Jaurès in Toulouse, France. We presented some preliminary data on picture naming and ageing, and once again showcased the potential of Angela's established research on bilingualism, lexical alignment and ageing.</div>
+&nbsp; 
+
+<div style="text-indent: -40px; padding-left: 40px;">
+de Bruin, A., Jones, E. G., & Sequeira, A. (2026, June). *Lexical alignment within and across languages in bilingual younger and older adults.* Conference on Multilingualsm, Toulouse, France.</div>
+&nbsp;
+
+<div style="text-indent: -40px; padding-left: 40px;">
+Ilchovska, Z. G., Arif, I., Nazir, F., & de Bruin, A. (2026, June). *Language control with ageing in heritage language speakers: Cued and voluntary language switching contexts.* Conference on Multilingualsm, Toulouse, France.</div>
+&nbsp;
+
+<div align="justify">
+**May 2026**: Nora and Zlati presented posters, while Angela gave a plenary talk, at the Northern SLA Round Table ("The multilingual North: Multilingualsm research across the N8"), held at Lancaster University. Our team demonstrated MultiAge's research plans, some preliminary data and most importantly - showcased important previous research on bilingualism, language control, and ageing.</div>
+
+<div align="center">
+<img src="D:/UoYork/Project/Website/mywebsitepage/NorthSLA_colage.png"  width="100%" height="100%"> </div>
+&nbsp;
+
+<div style="text-indent: -40px; padding-left: 40px;">
+de Bruin, A. (2026, May). *The influence of context on multilingual language production.* The multilingual North: Multilingualsm research across the N8, Lancaster, UK. </div>
+&nbsp;
+
+<div style="text-indent: -40px; padding-left: 40px;">
+Kennis, N., Eijk, L., & de Bruin, A. (2026, May). *Effects of interlocutor language profile on lexical alignment* The multilingual North: Multilingualsm research across the N8, Lancaster, UK. </div>
+&nbsp;
+
+<div style="text-indent: -40px; padding-left: 40px;">
+Ilchovska, Z. G., Arif, I., Nazir, F., & de Bruin, A. (2026, May). *Language control with ageing in heritage language speakers: Cued and voluntary language switching contexts* The multilingual North: Multilingualsm research across the N8, Lancaster, UK. </div>
+&nbsp;
+
 <div align="justify">
 **April 2026**: Zlati presented a talk at the University of Southampton, on language control and ageing. She discussed some preliminary findings that the project has already produced.
 &nbsp;
